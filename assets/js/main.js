@@ -10,38 +10,38 @@ const navigation = document.querySelector('.site-nav');
 // Comprobamos que ambos elementos existan
 if (menuButton && navigation) {
 
-  // FUNCION CERRAR MENÚ
+  //SINCRONIZAR MENU AL CAMBIAR PANTALLA
+  const mediaQuery = window.matchMedia('(min-width: 901px)');
 
+  mediaQuery.addEventListener('change', (event) =>{
+    if(event.matches){
+      closeMenu();
+    }
+  });
+
+  // FUNCIÓN PARA CAMBIAR EL ESTADO DEL MENÚ
+  function setMenuState(isOpen){
+    navigation.classList.toggle('is-open', isOpen);
+    menuButton.classList.toggle('is-open', isOpen);
+
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    menuButton.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+  }
+
+  // FUNCION CERRAR MENÚ
   function closeMenu(){
     //Cerrar navegacion
-    navigation.classList.remove('is-open');
-    menuButton.classList.remove('is-open');
-    //Actualizar boton
-    menuButton.setAttribute('aria-expanded', 'false');
-
-    //Actualizar ARIA
-    menuButton.setAttribute('aria-label', 'Abrir menú');
+    setMenuState(false);
   }
+
+
 
   // Escuchamos el evento de clic
   menuButton.addEventListener('click', () => {
 
-    // Alternamos el estado del menú
-    //const isOpen = navigation.classList.toggle('is-open');
-
-    if(navigation.classList.contains('is-open')){
-      closeMenu();
-    }else{
-
-      // Actualizamos el estado visual del botón
-      menuButton.classList.add('is-open');
-      navigation.classList.add('is-open');
-
-      // Actualizamos los atributos de accesibilidad
-      menuButton.setAttribute('aria-expanded', 'true');
-
-      menuButton.setAttribute('aria-label', 'Cerrar menú');
-    }
+    // preguntamos si existe la clase is-open
+    const isOpen = navigation.classList.contains('is-open');
+    setMenuState(!isOpen);
 
   });
 
@@ -51,6 +51,15 @@ if (menuButton && navigation) {
     link.addEventListener('click', closeMenu);
   });
 
+  document.addEventListener('keydown', (event) =>{
+
+    // console.log(event.key);
+
+    if(event.key === "Escape" && navigation.classList.contains("is-open")){
+      closeMenu();
+      menuButton.focus();
+    };
+
+  });
+
 }
-
-
