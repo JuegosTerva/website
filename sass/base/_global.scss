@@ -1,7 +1,7 @@
 @use '../abstracts/variables';
 
-//===========================================
-//     CONFIGURACIÓN GLOBAL
+/* =========================================== */
+/*     CONFIGURACIÓN GLOBAL                   */
 //===========================================
 
 // 1. MODELO DE CAJA
@@ -44,16 +44,8 @@ button {
 	cursor: pointer;
 }
 
-// 5 ACCESIBILIDAD
-
-@media (prefers-reduce-motion: reduce){
-	html{
-	scroll-behavior: auto;
-	}
-
-	*, *::before, *::after {
-	animation-duration: 0.01ms !important;
-	animation-iteration-count: 1 !important;
-	transition-duration: 0.01ms !important;
-	}
+/*-- 6 SECCIONES --*/
+section[id] {
+	scroll-margin-top: 6rem;
 }
+
