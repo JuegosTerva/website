@@ -1,0 +1,11 @@
+@use '../abstracts/variables';
+
+//===========================================
+//     JUEGOS TERVA - CONTENEDORES
+//===========================================
+
+.site-container {
+	width: calc(100% - (2*variables.$container-padding));
+	max-width: variables.$container-max-width;
+	margin-inline:auto;
+}

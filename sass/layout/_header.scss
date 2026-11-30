@@ -1,0 +1,90 @@
+@use '../abstracts/variables';
+
+//===========================================
+//     JUEGOS TERVA - ENCABEZADO
+//===========================================
+
+.site-header{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+
+	background-color: variables.$color-white;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+	&_inner {
+	min-height: 5rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap:variables.$spacing-lg;
+	}
+
+	&_brand{
+	display: inline-flex;
+	align-items: center;
+	flex-shrink: 0;
+	}
+
+	img{
+		display:block;
+		max-height: 3rem;
+		width: auto;
+	}
+
+	&_toggle{
+		display: none;
+		flex-direction: column;
+		justify-content: center;
+		gap: 5px;
+
+		width: 42px;
+		height: 42px;
+		padding: 8px;
+
+		border: none;
+		background: transparent;
+
+		span{
+			display: block;
+			width: 100%;
+			height: 2px;
+			border-radius: 2px;
+			background-color: variables.$color-text;
+		}
+	}
+}
+
+.site-main{
+	padding-top: 6rem;
+}
+
+@media (max-width: 900px){
+	.site-header{
+		&_inner{
+			flex-wrap: wrap;
+		}
+
+		&_toggle{
+			display:flex;
+		}
+
+		/*
+		&_toggle.is-open{
+			display: flex;
+			flex-direction: column;
+			align-items:flex-start;
+			width:100%;
+			padding: variables.$spacing-md 0;
+		}
+		*/
+	}
+
+	/*
+	.site-nav{
+	display:none;
+	}
+	*/
+}

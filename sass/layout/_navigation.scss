@@ -1,0 +1,70 @@
+@use '../abstracts/variables';
+
+//===========================================
+//    JUEGOS TERVA - BARRA DE NAVEGACION
+//===========================================
+
+.site-nav{
+	display: flex;
+	align-items: center;
+	gap: variables.$spacing-lg;
+
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+
+	transition:
+		opacity 0.3s ease,
+		transform 0.3s ease;
+
+	&_link {
+		color: variables.$color-text;
+		font-weight: 700;
+		transform: translateY(0);
+		transition: color 0.2s ease,
+				transform 0.2s ease;
+
+		&:hover{
+			color: variables.$color-primary;
+			text-decoration: none;
+			transform: translateY(-2px);
+		}
+	}
+}
+
+// Navegación para dispositivos pequeños
+
+@media (max-width: 900px){
+	.site-nav{
+	/* display:none;*/
+	
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 100%;
+	padding: variables.$spacing-md;
+	background-color: variables.$color-white;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08); 
+	flex-direction: column;
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-10px);
+
+	transition:
+		opacity 0.3s ease,
+		transform 0.3s ease,
+		visibility 0s linear 0.3s;
+
+	&.is-open{
+		
+		align-items:flex-start;
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(0);
+
+		transition-delay: 0s;
+
+
+	}
+	}
+}

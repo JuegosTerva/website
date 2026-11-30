@@ -3,36 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Prueba media query</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: sans-serif;
-      font-size: 1rem;
-      background-color: white;
-    }
+  <title>Prueba - Rediseño de Juegos Terva</title>
 
-    .contenedor {
-      padding: 2rem;
-      background-color: lightgray;
-    }
+  <!--- ESTILOS NUEVOS --->
+  <link href="assets/css/styles-new.css" rel="stylesheet" />
 
-    @media (max-width: 600px) {
-      body {
-        background-color: palegreen;
-      }
-
-      .contenedor {
-        font-size: 2rem;
-        background-color: lightblue;
-      }
-    }
-  </style>
+  <!--- TIPOGRAFIAS DE GOOGLE --->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <div class="contenedor">
-    <h1>¿Funcionan los estilos móviles?</h1>
-    <p>Este texto debería verse <strong>grande</strong> y el fondo <strong>azul</strong> si estás en celular.</p>
-  </div>
+  <header class="site-header">
+    <div class="site-container site-header_inner">
+      <a href="index.html" class="site-header_brand">
+        <img src="assets/img/logo-terva.png" alt="Juegos Terva Logo">
+      </a>
+
+      <button
+        class= "site-header_toggle"
+        type= "button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+        >
+        <!--- ÍCONO DE HAMBURGUESA -->
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Navegación principal">
+        <a class="site-nav_link" href="index.html">Inicio</a>
+        <a class="site-nav_link" href="#desarrollo">Desarrollo</a>
+        <a class="site-nav_link" href="#formacion">Formación</a>
+        <a class="site-nav_link" href="#">Recursos</a>
+        <a class="site-nav_link" href="#">Nosotros</a>
+        <a class="site-nav_link" href="contacto.html">Contacto</a>
+        
+      </nav>
+    </div>
+    
+  </header>
+
+  <main class="site-container site-main"> 
+   
+    <h1 id="desarrollo">Página prueba</h1>
+    
+    <p>Este espacio es para probar que funcionen las modificaciones mientras rediseñamos el sitio web de Juegos Terva.</p>
+
+    <button>¡Hola mundo!</button>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec nec bibendum turpis. Nulla a nunc nisl. Nullam molestie leo lacinia, egestas sem a, lobortis arcu. Ut ut maximus arcu, in tempor urna. Maecenas dignissim lectus eget velit aliquam, a finibus tellus posuere. Curabitur sagittis mauris tincidunt tellus efficitur, sit amet eleifend turpis ornare. Duis porttitor at elit ut hendrerit. Donec ultricies mattis nibh, a tristique quam pellentesque in. Pellentesque sollicitudin dapibus posuere. Integer consequat, arcu vitae accumsan commodo, ex erat porttitor est, ac varius erat risus nec tellus. Donec tempus sed diam quis placerat. Ut in arcu justo.</p>
+
+    <img src="assets/img/BannerYouTube.png"/>
+
+    <h1 id="formacion">Formación</h1>
+
+    <p>Praesent nec imperdiet purus. In ipsum risus, mollis eu est vel, lobortis dapibus lacus. Sed sit amet lorem leo. Morbi hendrerit volutpat ligula ut euismod. In condimentum luctus viverra. Morbi posuere fermentum sem, a dignissim arcu porttitor id. Vestibulum bibendum, ipsum sed tempus lobortis, purus libero ullamcorper nibh, id rutrum massa lacus eu nibh. Vivamus fermentum vulputate tristique. Proin rhoncus lacus dolor, nec semper lacus viverra et. Aenean a pulvinar nisi. Donec vehicula nulla sed lectus aliquam suscipit.</p>
+
+    <p>Vivamus ut laoreet arcu. Integer a interdum lectus, quis hendrerit mi. Morbi in suscipit orci, quis vulputate libero. Sed at odio auctor, maximus ex ac, faucibus purus. Praesent urna urna, sodales quis mattis sit amet, congue vitae justo. Sed semper dictum diam, et feugiat leo placerat id. Ut bibendum dignissim purus ac rutrum. Sed ullamcorper dictum congue. Sed iaculis risus in placerat sagittis. Morbi diam arcu, bibendum vitae risus et, tincidunt ultricies leo. Cras vitae elit vitae sem efficitur elementum. Praesent ullamcorper odio a elit bibendum ultricies in eu libero. Proin vel nisl tempus massa tincidunt blandit.</p>
+
+    </main>
+
+    <script src="assets/js/main.js"></script>
+
 </body>
 </html>
