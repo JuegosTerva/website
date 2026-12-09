@@ -1,0 +1,14 @@
+ID,Nombre,Apellido,Carrera,Taller,Asistencia,Calificación
+1,Ana,Ruíz,Diseño,IA,Sí,95
+2,Carlos,Mesa,Ingeniería,Excel,Sí,90
+3,Mariana,García,Psicología,Fotografía,No,0
+4,Luis,Torres,Ingeniería,Robótica,Sí,88
+5,Sofía,Ramírez,Psicología,IA,Sí,92
+6,Diego,Hernández,Administración,Excel,No,0
+7,Valeria,Sánchez,Diseño,Fotografía,Sí,96
+8,José,Martínez,Ingeniería,Robótica,Sí,85
+9,Fernanda,Cruz,Derecho,IA,No,0
+10,Miguel,Flores,Administración,Excel,Sí,91
+11,Daniela,Reyes,Psicología,IA,Sí,89
+12,Pablo,Morales,Diseño,Fotografía,Sí,93
+13,Belén,Fernández,Ingeniería,Excel,Si,45
